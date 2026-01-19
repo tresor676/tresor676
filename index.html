@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f3f5f9;
+    padding-bottom: 80px;
+}
+
+/* HEADER */
+.header {
+    background: #fff;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.header h1 {
+    flex: 1;
+    font-size: 18px;
+}
+
+.icon {
+    width: 24px;
+    height: 24px;
+    background: #2962ff;
+    border-radius: 50%;
+}
+
+/* BALANCE CARD */
+.balance-card {
+    margin: 16px;
+    padding: 24px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #2962ff, #6a1b9a);
+    color: white;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.balance-card small {
+    opacity: 0.85;
+}
+
+.balance-card h2 {
+    margin-top: 8px;
+    font-size: 32px;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    gap: 10px;
+    margin: 0 16px;
+}
+
+.stat {
+    flex: 1;
+    background: #fff;
+    padding: 14px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.stat small {
+    color: #777;
+}
+
+.stat strong {
+    display: block;
+    margin-top: 4px;
+}
+
+/* ACTIONS */
+.actions {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 20px 16px;
+}
+
+.action {
+    background: #fff;
+    border-radius: 14px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.action .icon {
+    margin: 0 auto 6px;
+}
+
+/* PLAN */
+.plan {
+    background: #fff;
+    margin: 16px;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.plan h3 {
+    margin-bottom: 6px;
+}
+
+.plan button {
+    margin-top: 12px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #2962ff;
+    color: white;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* BOTTOM NAV */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background: #fff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+}
+
+.nav-item {
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+}
+
+.nav-item.active {
+    color: #2962ff;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <h1>Dashboard</h1>
+    <div class="icon"></div>
+</div>
+
+<!-- BALANCE -->
+<div class="balance-card">
+    <small>Available Balance</small>
+    <h2>$0.00</h2>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+    <div class="stat">
+        <small>Deposit</small>
+        <strong>$0</strong>
+    </div>
+    <div class="stat">
+        <small>Profit</small>
+        <strong>$0</strong>
+    </div>
+    <div class="stat">
+        <small>Withdraw</small>
+        <strong>$0</strong>
+    </div>
+</div>
+
+<!-- ACTIONS -->
+<div class="actions">
+    <div class="action"><div class="icon"></div>Deposit</div>
+    <div class="action"><div class="icon"></div>Withdraw</div>
+    <div class="action"><div class="icon"></div>Invest</div>
+    <div class="action"><div class="icon"></div>History</div>
+</div>
+
+<!-- PLAN -->
+<div class="plan">
+    <h3>Investment Plan</h3>
+    <p>Daily ROI 11%</p>
+    <button>Start Now</button>
+</div>
+
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+    <div class="nav-item active">Home</div>
+    <div class="nav-item">Invest</div>
+    <div class="nav-item">Wallet</div>
+    <div class="nav-item">Profile</div>
+</div>
+
+</body>
+  </html>
